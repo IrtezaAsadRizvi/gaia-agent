@@ -1,0 +1,15 @@
+gradio[oauth]
+requests
+pandas
+openpyxl
+pypdf
+smolagents[litellm]
+duckduckgo-search
+ddgs
+wikipedia-api
+markdownify
+youtube-transcript-api
+huggingface_hub
+chess
+faster-whisper
+av>=11,<15  # faster-whisper passes metadata_errors, which PyAV 15+ dropped
